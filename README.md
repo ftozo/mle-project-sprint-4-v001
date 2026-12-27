@@ -70,3 +70,5 @@ uvicorn recommendations_service:app --port 8000
 Код для тестирования сервиса находится в файле `test_service.py`.
 
 python test_service.py
+
+Результаты тестирования показаны в test_log.txt
