@@ -71,4 +71,4 @@ uvicorn recommendations_service:app --port 8000
 
 python test_service.py
 
-Результаты тестирования показаны в test_log.txt
+Результаты тестирования показаны в test_service.log
